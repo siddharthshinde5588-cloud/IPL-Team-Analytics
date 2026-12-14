@@ -43,3 +43,25 @@ Developed an interactive IPL Cricket Analytics Dashboard to explore historical c
 Siddharth Balasaheb Shinde
 
 Aspiring Cricket Data Analyst
+
+
+
+## Dashboard Screenshots
+
+### IPL Dashboard – View 1
+![IPL Dashboard 1](Screenshot%202026-12-14%20112749.png)
+
+### IPL Dashboard – View 2
+![IPL Dashboard 2](Screenshot%202026-12-14%20112903.png)
+
+### IPL Dashboard – View 3
+![IPL Dashboard 3](Screenshot%202026-12-14%20112919.png)
+
+### IPL Dashboard – View 4
+![IPL Dashboard 4](Screenshot%202026-12-14%20112930.png)
+
+### IPL Dashboard – View 5
+![IPL Dashboard 5](Screenshot%202026-12-14%20112940.png)
+
+### IPL Dashboard – View 6
+![IPL Dashboard 6](Screenshot%202026-12-14%20112950.png)
